@@ -1617,7 +1617,152 @@
    "opp": "CHEBASKET",
    "oppFull": "CHEBASKET (Chernivtsi)",
    "time": "17:00",
-   "venue": "ЧОДЮСШ (м.Чернівці)"
+   "venue": "ЧОДЮСШ (м.Чернівці)",
+   "us": 63,
+   "them": 74,
+   "lines": {
+    "m-manuilyk": {
+     "n": 5,
+     "name": "Максим Мануйлик",
+     "start": false,
+     "min": "18:52",
+     "oreb": 1,
+     "dreb": 2,
+     "reb": 3,
+     "ast": 2,
+     "pf": 3,
+     "tov": 2,
+     "stl": 1,
+     "blk": 0,
+     "eff": 4,
+     "pm": -4,
+     "pts": 6
+    },
+    "mykhailovych": {
+     "n": 6,
+     "name": "Вадим Михайлович",
+     "start": true,
+     "min": "26:37",
+     "oreb": 4,
+     "dreb": 4,
+     "reb": 8,
+     "ast": 0,
+     "pf": 1,
+     "tov": 3,
+     "stl": 1,
+     "blk": 0,
+     "eff": 9,
+     "pm": -11,
+     "pts": 10
+    },
+    "hanytskyi": {
+     "n": 8,
+     "name": "Гліб Ганицький",
+     "start": false,
+     "min": "38:15",
+     "oreb": 5,
+     "dreb": 4,
+     "reb": 9,
+     "ast": 2,
+     "pf": 0,
+     "tov": 3,
+     "stl": 0,
+     "blk": 1,
+     "eff": 16,
+     "pm": -7,
+     "pts": 12
+    },
+    "vakulenko": {
+     "n": 19,
+     "name": "Артем Вакуленко",
+     "start": true,
+     "min": "19:13",
+     "oreb": 0,
+     "dreb": 4,
+     "reb": 4,
+     "ast": 1,
+     "pf": 0,
+     "tov": 3,
+     "stl": 2,
+     "blk": 0,
+     "eff": 2,
+     "pm": -9,
+     "pts": 3
+    },
+    "rudomanenko": {
+     "n": 21,
+     "name": "Артем Рудоманенко",
+     "start": true,
+     "min": "14:29",
+     "oreb": 2,
+     "dreb": 0,
+     "reb": 2,
+     "ast": 0,
+     "pf": 4,
+     "tov": 0,
+     "stl": 0,
+     "blk": 1,
+     "eff": 7,
+     "pm": -5,
+     "pts": 5
+    },
+    "rublenko": {
+     "n": 22,
+     "name": "Ігор Рубленко",
+     "start": false,
+     "min": "08:03",
+     "oreb": 1,
+     "dreb": 1,
+     "reb": 2,
+     "ast": 0,
+     "pf": 3,
+     "tov": 0,
+     "stl": 0,
+     "blk": 0,
+     "eff": 2,
+     "pm": -1,
+     "pts": 2
+    },
+    "bakhtieiev": {
+     "n": 30,
+     "name": "Владислав Бахтєєв",
+     "start": false,
+     "min": "13:23",
+     "oreb": 0,
+     "dreb": 2,
+     "reb": 2,
+     "ast": 0,
+     "pf": 1,
+     "tov": 0,
+     "stl": 0,
+     "blk": 0,
+     "eff": 5,
+     "pm": 0,
+     "pts": 5
+    },
+    "r-manuilyk": {
+     "n": 35,
+     "name": "Роман Мануйлик",
+     "start": true,
+     "min": "30:22",
+     "oreb": 0,
+     "dreb": 2,
+     "reb": 2,
+     "ast": 4,
+     "pf": 2,
+     "tov": 3,
+     "stl": 0,
+     "blk": 0,
+     "eff": 5,
+     "pm": -3,
+     "pts": 11
+    }
+   },
+   "top": [
+    "hanytskyi",
+    12
+   ],
+   "win": false
   },
   "6209159": {
    "date": "2026-12-06",
@@ -2806,15 +2951,15 @@
    1
   ],
   [
-   "DiDiBao",
-   8,
-   5,
-   3
+   "Chaika-VMSU",
+   11,
+   7,
+   4
   ],
   [
-   "Chaika-VMSU",
-   10,
-   6,
+   "DiDiBao",
+   9,
+   5,
    4
   ],
   [
@@ -2824,16 +2969,16 @@
    6
   ],
   [
-   "Freedom UA",
-   6,
-   1,
-   5
+   "CHEBASKET",
+   11,
+   2,
+   9
   ],
   [
-   "CHEBASKET",
-   10,
+   "Freedom UA",
+   7,
    1,
-   9
+   6
   ]
  ],
  "eybl20": {
