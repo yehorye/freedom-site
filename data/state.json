@@ -1224,18 +1224,20 @@
    "oppFull": "Niko-Basket-2 (Mykolaiv)"
   },
   "6191626": {
-   "date": "2026-11-14",
+   "date": "2026-12-11",
    "venue": "",
    "home": true,
    "opp": "DiDiBao",
-   "oppFull": "DiDiBao (Kamianets-Podilskyi)"
+   "oppFull": "DiDiBao (Kamianets-Podilskyi)",
+   "time": "17:00"
   },
   "6191627": {
-   "date": "2026-11-15",
+   "date": "2026-12-12",
    "venue": "",
    "home": true,
    "opp": "DiDiBao",
-   "oppFull": "DiDiBao (Kamianets-Podilskyi)"
+   "oppFull": "DiDiBao (Kamianets-Podilskyi)",
+   "time": "11:00"
   },
   "6191630": {
    "date": "2026-11-21",
