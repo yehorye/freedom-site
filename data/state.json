@@ -1229,7 +1229,135 @@
    "home": true,
    "opp": "DiDiBao",
    "oppFull": "DiDiBao (Kamianets-Podilskyi)",
-   "time": "17:00"
+   "time": "17:00",
+   "us": 51,
+   "them": 68,
+   "lines": {
+    "lishchyna": {
+     "n": 2,
+     "name": "Архіп ЛIщина",
+     "start": false,
+     "min": "21:45",
+     "oreb": 1,
+     "dreb": 3,
+     "reb": 4,
+     "ast": 1,
+     "pf": 4,
+     "tov": 1,
+     "stl": 0,
+     "blk": 0,
+     "eff": 3,
+     "pm": -20,
+     "pts": 5
+    },
+    "horb": {
+     "n": 3,
+     "name": "Євген Горб",
+     "start": true,
+     "min": "24:22",
+     "oreb": 0,
+     "dreb": 3,
+     "reb": 3,
+     "ast": 2,
+     "pf": 2,
+     "tov": 5,
+     "stl": 1,
+     "blk": 0,
+     "eff": 7,
+     "pm": 1,
+     "pts": 13
+    },
+    "mykhailovych": {
+     "n": 6,
+     "name": "Вадим Михайлович",
+     "start": true,
+     "min": "11:44",
+     "oreb": 0,
+     "dreb": 1,
+     "reb": 1,
+     "ast": 0,
+     "pf": 4,
+     "tov": 0,
+     "stl": 1,
+     "blk": 0,
+     "eff": -2,
+     "pm": 7,
+     "pts": 0
+    },
+    "hanytskyi": {
+     "n": 8,
+     "name": "Гліб Ганицький",
+     "start": true,
+     "min": "34:13",
+     "oreb": 3,
+     "dreb": 8,
+     "reb": 11,
+     "ast": 0,
+     "pf": 3,
+     "tov": 7,
+     "stl": 1,
+     "blk": 0,
+     "eff": 11,
+     "pm": -11,
+     "pts": 7
+    },
+    "vakulenko": {
+     "n": 19,
+     "name": "Артем Вакуленко",
+     "start": false,
+     "min": "21:07",
+     "oreb": 2,
+     "dreb": 8,
+     "reb": 10,
+     "ast": 1,
+     "pf": 1,
+     "tov": 3,
+     "stl": 0,
+     "blk": 1,
+     "eff": 10,
+     "pm": -8,
+     "pts": 7
+    },
+    "rudomanenko": {
+     "n": 21,
+     "name": "Артем Рудоманенко",
+     "start": true,
+     "min": "27:57",
+     "oreb": 7,
+     "dreb": 8,
+     "reb": 15,
+     "ast": 2,
+     "pf": 1,
+     "tov": 3,
+     "stl": 0,
+     "blk": 2,
+     "eff": 16,
+     "pm": -20,
+     "pts": 5
+    },
+    "r-manuilyk": {
+     "n": 35,
+     "name": "Роман Мануйлик",
+     "start": false,
+     "min": "09:12",
+     "oreb": 1,
+     "dreb": 1,
+     "reb": 2,
+     "ast": 2,
+     "pf": 1,
+     "tov": 3,
+     "stl": 1,
+     "blk": 0,
+     "eff": -3,
+     "pm": -10,
+     "pts": 0
+    }
+   },
+   "top": [
+    "horb",
+    13
+   ],
+   "win": false
   },
   "6191627": {
    "date": "2026-12-12",
@@ -3112,8 +3240,8 @@
   ],
   [
    "DiDiBao",
-   10,
-   5,
+   11,
+   6,
    5
   ],
   [
@@ -3130,9 +3258,9 @@
   ],
   [
    "Freedom UA",
-   8,
+   9,
    1,
-   7
+   8
   ]
  ],
  "eybl20": {
