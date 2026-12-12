@@ -1365,7 +1365,135 @@
    "home": true,
    "opp": "DiDiBao",
    "oppFull": "DiDiBao (Kamianets-Podilskyi)",
-   "time": "12:00"
+   "time": "12:00",
+   "us": 49,
+   "them": 77,
+   "lines": {
+    "lishchyna": {
+     "n": 2,
+     "name": "Архіп ЛIщина",
+     "start": false,
+     "min": "-",
+     "oreb": 0,
+     "dreb": 0,
+     "reb": 0,
+     "ast": 0,
+     "pf": 0,
+     "tov": 0,
+     "stl": 0,
+     "blk": 0,
+     "eff": 0,
+     "pm": 0,
+     "pts": 0
+    },
+    "horb": {
+     "n": 3,
+     "name": "Євген Горб",
+     "start": true,
+     "min": "19:53",
+     "oreb": 0,
+     "dreb": 3,
+     "reb": 3,
+     "ast": 4,
+     "pf": 2,
+     "tov": 2,
+     "stl": 0,
+     "blk": 0,
+     "eff": 8,
+     "pm": -3,
+     "pts": 12
+    },
+    "mykhailovych": {
+     "n": 6,
+     "name": "Вадим Михайлович",
+     "start": true,
+     "min": "30:49",
+     "oreb": 0,
+     "dreb": 3,
+     "reb": 3,
+     "ast": 0,
+     "pf": 1,
+     "tov": 2,
+     "stl": 1,
+     "blk": 0,
+     "eff": 0,
+     "pm": -28,
+     "pts": 9
+    },
+    "hanytskyi": {
+     "n": 8,
+     "name": "Гліб Ганицький",
+     "start": true,
+     "min": "35:23",
+     "oreb": 2,
+     "dreb": 5,
+     "reb": 7,
+     "ast": 1,
+     "pf": 3,
+     "tov": 4,
+     "stl": 0,
+     "blk": 0,
+     "eff": 6,
+     "pm": -20,
+     "pts": 8
+    },
+    "vakulenko": {
+     "n": 19,
+     "name": "Артем Вакуленко",
+     "start": false,
+     "min": "23:27",
+     "oreb": 2,
+     "dreb": 2,
+     "reb": 4,
+     "ast": 0,
+     "pf": 0,
+     "tov": 5,
+     "stl": 1,
+     "blk": 1,
+     "eff": 0,
+     "pm": -20,
+     "pts": 0
+    },
+    "rudomanenko": {
+     "n": 21,
+     "name": "Артем Рудоманенко",
+     "start": true,
+     "min": "25:01",
+     "oreb": 2,
+     "dreb": 4,
+     "reb": 6,
+     "ast": 0,
+     "pf": 4,
+     "tov": 3,
+     "stl": 2,
+     "blk": 1,
+     "eff": 9,
+     "pm": -13,
+     "pts": 5
+    },
+    "r-manuilyk": {
+     "n": 35,
+     "name": "Роман Мануйлик",
+     "start": false,
+     "min": "17:32",
+     "oreb": 0,
+     "dreb": 2,
+     "reb": 2,
+     "ast": 3,
+     "pf": 1,
+     "tov": 1,
+     "stl": 0,
+     "blk": 0,
+     "eff": 2,
+     "pm": -18,
+     "pts": 3
+    }
+   },
+   "top": [
+    "horb",
+    12
+   ],
+   "win": false
   },
   "6191630": {
    "date": "2026-11-21",
@@ -2077,6 +2205,13 @@
   },
   "6209214": {
    "date": "2027-01-23",
+   "home": false,
+   "opp": "DiDiBao",
+   "oppFull": "DiDiBao (Kamianets-Podilskyi)",
+   "venue": "ДЮСШ №1 (Кам‘янець-Подільський)"
+  },
+  "6209215": {
+   "date": "2027-01-24",
    "home": false,
    "opp": "DiDiBao",
    "oppFull": "DiDiBao (Kamianets-Podilskyi)",
@@ -3240,8 +3375,8 @@
   ],
   [
    "DiDiBao",
-   11,
-   6,
+   12,
+   7,
    5
   ],
   [
@@ -3258,9 +3393,9 @@
   ],
   [
    "Freedom UA",
-   9,
+   10,
    1,
-   8
+   9
   ]
  ],
  "eybl20": {
