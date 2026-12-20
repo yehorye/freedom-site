@@ -2317,7 +2317,135 @@
    "opp": "Polissya",
    "oppFull": "Polissya-Zhytomyr Polytechnic",
    "venue": "Спортивна база `Сокіл` (Пуща)",
-   "time": "12:00"
+   "time": "12:00",
+   "us": 95,
+   "them": 88,
+   "lines": {
+    "horb": {
+     "n": 3,
+     "name": "Євген Горб",
+     "start": true,
+     "min": "12:00",
+     "oreb": 1,
+     "dreb": 4,
+     "reb": 5,
+     "ast": 2,
+     "pf": 1,
+     "tov": 2,
+     "stl": 0,
+     "blk": 0,
+     "eff": 7,
+     "pm": 1,
+     "pts": 6
+    },
+    "m-manuilyk": {
+     "n": 5,
+     "name": "Максим Мануйлик",
+     "start": false,
+     "min": "-",
+     "oreb": 0,
+     "dreb": 0,
+     "reb": 0,
+     "ast": 0,
+     "pf": 0,
+     "tov": 0,
+     "stl": 0,
+     "blk": 0,
+     "eff": 0,
+     "pm": 0,
+     "pts": 0
+    },
+    "mykhailovych": {
+     "n": 6,
+     "name": "Вадим Михайлович",
+     "start": false,
+     "min": "16:25",
+     "oreb": 0,
+     "dreb": 3,
+     "reb": 3,
+     "ast": 1,
+     "pf": 2,
+     "tov": 0,
+     "stl": 0,
+     "blk": 0,
+     "eff": 2,
+     "pm": -7,
+     "pts": 2
+    },
+    "hanytskyi": {
+     "n": 8,
+     "name": "Гліб Ганицький",
+     "start": true,
+     "min": "37:42",
+     "oreb": 2,
+     "dreb": 5,
+     "reb": 7,
+     "ast": 5,
+     "pf": 3,
+     "tov": 2,
+     "stl": 4,
+     "blk": 1,
+     "eff": 21,
+     "pm": 7,
+     "pts": 11
+    },
+    "bondar": {
+     "n": 18,
+     "name": "Олексій Бондар",
+     "start": false,
+     "min": "-",
+     "oreb": 0,
+     "dreb": 0,
+     "reb": 0,
+     "ast": 0,
+     "pf": 0,
+     "tov": 0,
+     "stl": 0,
+     "blk": 0,
+     "eff": 0,
+     "pm": 0,
+     "pts": 0
+    },
+    "vakulenko": {
+     "n": 19,
+     "name": "Артем Вакуленко",
+     "start": false,
+     "min": "19:15",
+     "oreb": 4,
+     "dreb": 3,
+     "reb": 7,
+     "ast": 0,
+     "pf": 2,
+     "tov": 2,
+     "stl": 0,
+     "blk": 2,
+     "eff": 11,
+     "pm": 5,
+     "pts": 6
+    },
+    "rudomanenko": {
+     "n": 21,
+     "name": "Артем Рудоманенко",
+     "start": true,
+     "min": "23:07",
+     "oreb": 5,
+     "dreb": 3,
+     "reb": 8,
+     "ast": 1,
+     "pf": 4,
+     "tov": 0,
+     "stl": 0,
+     "blk": 1,
+     "eff": 22,
+     "pm": 2,
+     "pts": 12
+    }
+   },
+   "top": [
+    "rudomanenko",
+    12
+   ],
+   "win": true
   },
   "6209181": {
    "date": "2027-01-09",
@@ -2349,6 +2477,13 @@
   },
   "6209223": {
    "date": "2027-02-06",
+   "home": true,
+   "opp": "Chaika-VMSU",
+   "oppFull": "Chaika-VMSU (Odesa)",
+   "venue": "СК НУФВСУ (Київ)"
+  },
+  "6209226": {
+   "date": "2027-02-07",
    "home": true,
    "opp": "Chaika-VMSU",
    "oppFull": "Chaika-VMSU (Odesa)",
@@ -3500,38 +3635,38 @@
  "standings": [
   [
    "Polissya",
-   13,
+   14,
    12,
-   1
+   2
   ],
   [
    "Chaika-VMSU",
-   13,
-   9,
+   14,
+   10,
    4
   ],
   [
    "DiDiBao",
-   13,
-   8,
+   14,
+   9,
    5
   ],
   [
    "Niko-Basket-2",
-   11,
+   12,
    4,
-   7
+   8
   ],
   [
    "CHEBASKET",
-   13,
+   14,
    3,
-   10
+   11
   ],
   [
    "Freedom UA",
-   11,
-   1,
+   12,
+   2,
    10
   ]
  ],
